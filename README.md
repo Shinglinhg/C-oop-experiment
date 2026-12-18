@@ -1,5 +1,7 @@
 # C-oop-experiment
-fun experiment trying to add classes and methods into C23 macros
+This project is just a fun experiment I did where I tried to adding as close to a class with methods as I could using macros in C23 
+
+This is not a serious project, do not use it.
 
 ### Example usage:
 ```c
